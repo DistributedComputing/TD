@@ -34,7 +34,7 @@ COURSE_DOCSDIR      := $(DOCSDIR)/$(COURSE)
 CORRECTION_DOCSDIR  := $(COURSE_DOCSDIR)/correction
 
 # LaTeX engine and number of compilation passes.
-PDFLATEX ?= pdflatex
+PDFLATEX ?= python3 latex-libs/prettytex.py pdflatex
 _PASSES  := 2
 PDFLATEX_FLAGS := -halt-on-error -interaction=nonstopmode
 
