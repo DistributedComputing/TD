@@ -1,0 +1,30 @@
+% SPDX-License-Identifier: CC-BY-SA-4.0
+% Author: Matthieu Perrin
+
+\documentclass{td}
+
+\usepackage{src/sty/requirements}
+\usepackage{src/courses/scsd/config}
+  
+\hypersetup{
+  pdftitle  = {Services de communication et systèmes distribués -- Livret de TD},
+  pdfauthor = {Matthieu Perrin},
+  pdfsubject  = {Livret de TD de M2 sur la réplication et la tolérance aux fautes},
+  pdfkeywords = {cohérence, consensus, fiabilité, machine à états répliquée, pannes franches, réplication}
+}
+
+\begin{document}
+
+\numerosession{3}
+\typesession[TD]{Séance de Travaux Dirigés}
+
+\session[Pallier la perte de messages]{Pallier la perte de messages%
+    \footnote{[BBT96] Anindya Basu, Bernadette Charron-Bost, Sam Toueg.
+    \emph{Simulating Reliable Links with Unreliable Links in the Presence of Process Crashes} (WDAG (maintenant DISC) 96)}}
+\input{communication/broadcast/fair-lossy}    \vspace{5mm}
+\input{communication/broadcast/quasireliable} \newpage
+\input{communication/broadcast/urb}
+ 
+\end{document}
+
+\endinput

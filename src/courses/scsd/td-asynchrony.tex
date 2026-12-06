@@ -1,0 +1,27 @@
+% SPDX-License-Identifier: CC-BY-SA-4.0
+% Author: Matthieu Perrin
+
+\documentclass{td}
+
+\usepackage{src/sty/requirements}
+\usepackage{src/courses/scsd/config}
+  
+\hypersetup{
+  pdftitle  = {Services de communication et systèmes distribués -- Livret de TD},
+  pdfauthor = {Matthieu Perrin},
+  pdfsubject  = {Livret de TD de M2 sur la réplication et la tolérance aux fautes},
+  pdfkeywords = {cohérence, consensus, fiabilité, machine à états répliquée, pannes franches, réplication}
+}
+
+\begin{document}
+
+\numerosession{1}
+\typesession[TD]{Séance de Travaux Dirigés}
+
+\session{Systèmes asynchrones à passage de messages}
+\input{communication/system/executions}        \vspace{5mm}
+\input{communication/system/clock}             \vspace{5mm}
+ 
+\end{document}
+
+\endinput

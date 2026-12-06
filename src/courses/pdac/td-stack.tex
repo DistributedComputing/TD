@@ -1,0 +1,27 @@
+% SPDX-License-Identifier: CC-BY-SA-4.0
+% Author: Matthieu Perrin
+
+\documentclass{td}
+
+\usepackage{src/sty/requirements}
+\usepackage{src/courses/pdac/config}
+
+\hypersetup{
+  pdftitle  = {Programmation Distribuée},
+  pdfauthor = {Matthieu Perrin},
+  pdfsubject  = {TD de M1 du cours sur l'algorithmique des structures de données concurrentes},
+  pdfkeywords = {concurrence, instructions spéciales, Java, linéarisabilité, progrès non-bloquant}
+}
+
+\begin{document}
+
+\numerosession{2}
+\typesession[TD]{Travaux Dirigés}
+
+\session{Algorithmes de pile en Java}
+\input{synchronization/datastructures/boundedstack.tex}
+\input{synchronization/datastructures/stack}
+
+\end{document}
+
+\endinput
