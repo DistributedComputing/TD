@@ -10,7 +10,8 @@
   On rappelle que la méthode \lstinline{AtomicInteger.getAndIncrement()} incrémente le contenu de son instance, et retourne la valeur écrasée de manière atomique. 
 
   \begin{questions}
-  \item Proposez une implémentation d'un verrou \emph{starvation-free} en utilisant l'instruction spéciale \lstinline{getAndIncrement}
+  \item En utilisant l'instruction spéciale \lstinline{getAndIncrement},
+    proposez une implémentation d'un verrou \emph{starvation-free} 
     et capable de supporter un nombre de threads inconnu lors de sa construction.
   \end{questions}
 

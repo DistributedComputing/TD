@@ -2,7 +2,7 @@
 % Author: Matthieu Perrin
 
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{requirements}[2026/09/09 Shared Configurations of the DistributedComputing exercise booklets]
+\ProvidesPackage{src/sty/requirements}[2026/09/09 Shared Configurations of the DistributedComputing exercise booklets]
 
 \RequirePackage[T1]{fontenc}
 \RequirePackage[hidelinks]{hyperref}
@@ -19,5 +19,23 @@
 \newcommand\eqdef{\stackrel{\text{def}}{=}}
 \newtheorem{definition}{Definition}
 \newtheorem{theorem}{Théorème}
+
+
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127}
+\DeclareFontShape{U}{rsfs}{m}{n}{
+  <-6.5>    rsfs5
+  <6.5-8.5> rsfs7
+  <8.5->    rsfs10
+}{}
+
+\DeclareFontFamily{U}{stmry}{}
+\DeclareFontShape{U}{stmry}{m}{n}{
+  <-5.5>    stmary5
+  <5.5-6.5> stmary6
+  <6.5-7.5> stmary7
+  <7.5-8.5> stmary8
+  <8.5-9.5> stmary9
+  <9.5->    stmary10
+}{}
 
 \endinput

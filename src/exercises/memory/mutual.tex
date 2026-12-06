@@ -23,8 +23,8 @@
       \caption{Motifs en passage de messages}
       \label{algo:MPPatterns}
     \end{algorithm}
-  \end{minipage}
-  \begin{minipage}{.5\textwidth}
+  \end{minipage}%
+  \begin{minipage}{.45\textwidth}
     \begin{algorithm}[H]
       $\Reg \leftarrow [\False, \False]$\;
       \Method{$\RWPatterns(m)$}{
@@ -76,7 +76,7 @@
   \end{algorithm}
 
   \begin{questions}
-  \item Démontrez que l'algorithme~\ref{algo:MBroadcast} vérifie la propriété Mutual ordering dans le modèle \linebreak $\mathcal{CAMP}_{n, t}[causal-broadcast]$.
+  \item Démontrez que l'algorithme~\ref{algo:MBroadcast} vérifie la propriété Mutual ordering dans le modèle \\ $\mathcal{CAMP}_{n, t}[causal-broadcast]$.
   \item On cherche maintenant à implémenter directement \Broadcast{mutual} dans le modèle  $\mathcal{CAMP}_{n, t}[\emptyset]$.
     Proposer une implémentation qui réduit la complexité au maximum. 
   \end{questions}

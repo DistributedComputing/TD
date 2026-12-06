@@ -27,23 +27,19 @@
   \item La lumière est invisible depuis l'extérieur de la pièce,
     et il n'y a aucun autre moyen de communication entre les étudiants.
   \end{itemize}
-  
-  \begin{questions}
-  \item Énoncez précisément ce que doit garantir une stratégie réussie.
-  \end{questions}
-  \begin{corrections}
+
+  \question{Énoncez précisément ce que doit garantir une stratégie réussie.}
+  \correction{
     Une stratégie correcte doit vérifier :
     \begin{description}
     \item[Sûreté.] Si un étudiant déclare \og Nous avons tous visité la pièce \fg,
-      alors tous les étudiants l'ont effectivement visitée.
+      tous les étudiants l'ont effectivement visitée.
     \item[Vivacité.] Avec probabilité 1, un étudiant finira par pouvoir faire cette déclaration.
     \end{description}
-  \end{corrections}
+  }
   
-  \begin{questions}
-  \item Proposez une stratégie et justifiez brièvement en quoi elle satisfait l'exigence précédente.
-  \end{questions}
-  \begin{corrections}
+  \question{Proposez une stratégie et justifiez brièvement en quoi elle satisfait l'exigence précédente.}
+  \correction{
     Une stratégie possible consiste à désigner un étudiant comme \emph{délégué} :
     \begin{itemize}
     \item Chaque étudiant non délégué allume la lumière la première fois qu'il entre
@@ -55,19 +51,19 @@
     Cette stratégie garantit la sûreté (le délégué ne peut compter qu'un allumage par étudiant)
     et la vivacité presque sûrement (le tirage aléatoire finit par sélectionner chaque étudiant
     au moins une fois alors que la lumière est éteinte).
-  \end{corrections}
+  }
 
-  \begin{questions}
-  \item Quelle hypothèse sur la suite des étudiants sélectionnés suffit-elle
+  \question{
+    Quelle hypothèse sur la suite des étudiants sélectionnés suffit-elle
     à garantir la vivacité de cette stratégie de manière déterministe ?
-  \end{questions}
-  \begin{corrections}
+  }
+  \correction{
     Il suffit que la sélection soit équitable : tant qu'aucun étudiant ne déclare
     que tous ont visité la pièce, chaque étudiant est sélectionné une infinité de fois.
     Il n'est pas nécessaire de supposer une borne sur le temps entre deux sélections
     d'un même étudiant.
-  \end{corrections}
-  
+  }
+
 \end{exercice}
 
 \endgroup
